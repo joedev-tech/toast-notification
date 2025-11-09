@@ -1,0 +1,86 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+body {
+  background: #bdbdca9d;
+}
+.buttons {
+  margin: 60px;
+}
+.buttons button {
+  width: 70px;
+  height: 30px;
+  outline: none;
+  margin: 0 10px;
+  cursor: pointer;
+  background: #473f3f;
+  color: #fff;
+}
+
+.toastDiv {
+  position: absolute;
+  bottom: 25px;
+  right: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  overflow: hidden;
+}
+.toast {
+  width: 250px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  margin: 10px 0;
+  font-weight: 500;
+  padding-left: 6px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  position: relative;
+  transform: translateX(100%);
+  animation: moveleft 0.5s linear forwards;
+}
+
+@keyframes moveleft {
+  100% {
+    transform: translateX(0);
+  }
+}
+/*.toast i {
+  margin: 0 10px;
+  font-size: 14px;
+  color: green;
+}
+.toast .error i {
+  color: red;
+}
+.toast .invalid i {
+  color: orange;
+}*/
+
+.toast::after {
+  content: "";
+  width: 100%;
+  height: 3px;
+  left: 0;
+  bottom: 0;
+  position: absolute;
+  background: green;
+  animation: anim 6s linear forwards;
+}
+
+@keyframes anim {
+  100% {
+    width: 0;
+  }
+}
+
+.toast.error::after {
+  background: red;
+}
+.toast.invalid::after {
+  background: orange;
+}

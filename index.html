@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toast Notification</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script
+      src="https://kit.fontawesome.com/c4254e24a8.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="buttons">
+      <button onclick="displayToast(successMsg)">Success</button>
+      <button onclick="displayToast(errorMsg)">Error</button>
+      <button onclick="displayToast(invalidMsg)">Invalid</button>
+    </div>
+
+    <div class="toastDiv" id="toastDiv"></div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
